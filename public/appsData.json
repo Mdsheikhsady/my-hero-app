@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co.com/996MX39q/demo-app-1.webp",
+    "title": "ChatWave",
+    "companyName": "NovaTech Labs",
+    "id": 1,
+    "description": "fast messaging",
+    "size": 45,
+    "reviews": 12456,
+    "ratingAvg": 4.6,
+    "downloads": 2.9,
+    "ratings": [
+      { "name": "1 star", "count": 321 },
+      { "name": "2 star", "count": 612 },
+      { "name": "3 star", "count": 1056 },
+      { "name": "4 star", "count": 3042 },
+      { "name": "5 star", "count": 7425 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MkxqqyXN/demo-app-2.webp",
+    "title": "FitTrack",
+    "companyName": "ActiveCore Inc.",
+    "id": 2,
+    "description": "Track workouts",
+    "size": 72,
+    "reviews": 9021,
+    "ratingAvg": 4.3,
+    "downloads": 1.8,
+    "ratings": [
+      { "name": "1 star", "count": 520 },
+      { "name": "2 star", "count": 810 },
+      { "name": "3 star", "count": 1320 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4571 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/q3DFHykR/demo-app-3.webp",
+    "title": "PhotoSmith",
+    "companyName": "PixelPerfect Studio",
+    "id": 3,
+    "description": "Edit photos",
+    "size": 88,
+    "reviews": 15032,
+    "ratingAvg": 4.8,
+    "downloads": 4.2,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 650 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 10832 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Xr838zjV/demo-app-4.webp",
+    "title": "NoteEase",
+    "companyName": "MindFlow",
+    "id": 4,
+    "description": "Smart notes",
+    "size": 28,
+    "reviews": 7520,
+    "ratingAvg": 4.2,
+    "downloads": 1.2,
+    "ratings": [
+      { "name": "1 star", "count": 510 },
+      { "name": "2 star", "count": 680 },
+      { "name": "3 star", "count": 1120 },
+      { "name": "4 star", "count": 2440 },
+      { "name": "5 star", "count": 2770 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RTJpR9Tk/demo-app-5.webp",
+    "title": "Learnify",
+    "companyName": "Edutech Global",
+    "id": 5,
+    "description": "Learning app",
+    "size": 130,
+    "reviews": 18022,
+    "ratingAvg": 4.7,
+    "downloads": 5.8,
+    "ratings": [
+      { "name": "1 star", "count": 460 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 11062 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qYJM8hX4/demo-app-6.webp",
+    "title": "SoundBox",
+    "companyName": "WaveMedia",
+    "id": 6,
+    "description": "Stream download",
+    "size": 90,
+    "reviews": 25000,
+    "ratingAvg": 4.9,
+    "downloads": 9.5,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1080 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 18800 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=7",
+    "title": "TravelMate",
+    "companyName": "SkyRoute",
+    "id": 7,
+    "description": "Book all.",
+    "size": 110,
+    "reviews": 11800,
+    "ratingAvg": 4.4,
+    "downloads": 3.1,
+    "ratings": [
+      { "name": "1 star", "count": 820 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 5580 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=8",
+    "title": "Shopzy",
+    "companyName": "NextBuy",
+    "id": 8,
+    "description": "Shopping app",
+    "size": 66,
+    "reviews": 17400,
+    "ratingAvg": 4.5,
+    "downloads": 6.8,
+    "ratings": [
+      { "name": "1 star", "count": 620 },
+      { "name": "2 star", "count": 950 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4400 },
+      { "name": "5 star", "count": 9330 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=9",
+    "title": "TaskHero",
+    "companyName": "Prodify Labs",
+    "id": 9,
+    "description": "Boost productivity",
+    "size": 49,
+    "reviews": 6400,
+    "ratingAvg": 4.1,
+    "downloads": 9.5,
+    "ratings": [
+      { "name": "1 star", "count": 480 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 1800 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=10",
+    "title": "DocuScan",
+    "companyName": "Scanify",
+    "id": 10,
+    "description": "Easily scan",
+    "size": 60,
+    "reviews": 8100,
+    "ratingAvg": 4.3,
+    "downloads": 1.3,
+    "ratings": [
+      { "name": "1 star", "count": 320 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 2300 },
+      { "name": "5 star", "count": 3950 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=11",
+    "title": "QuickPay",
+    "companyName": "FinCore",
+    "id": 11,
+    "description": "Money transfers.",
+    "size": 41,
+    "reviews": 22000,
+    "ratingAvg": 4.8,
+    "downloads": 8.0,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 15200 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=12",
+    "title": "EcoMap",
+    "companyName": "GreenVision",
+    "id": 12,
+    "description": "Find eco routes",
+    "size": 80,
+    "reviews": 5600,
+    "ratingAvg": 4.0,
+    "downloads": 7.0,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 670 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 1410 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=13",
+    "title": "NewsHub",
+    "companyName": "InfoStream",
+    "id": 13,
+    "description": "Get latest news",
+    "size": 38,
+    "reviews": 14300,
+    "ratingAvg": 4.5,
+    "downloads": 5.5,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4400 },
+      { "name": "5 star", "count": 6500 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=14",
+    "title": "GameZone",
+    "companyName": "PixelBurst",
+    "id": 14,
+    "description": "Play discover",
+    "size": 150,
+    "reviews": 32000,
+    "ratingAvg": 4.9,
+    "downloads": 1.5,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 22300 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=15",
+    "title": "BudgetPro",
+    "companyName": "FinLogix",
+    "id": 15,
+    "description": "Manage finances",
+    "size": 55,
+    "reviews": 10900,
+    "ratingAvg": 4.6,
+    "downloads": 3.4,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 620 },
+      { "name": "3 star", "count": 980 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 5980 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=16",
+    "title": "PetCare",
+    "companyName": "HappyTails",
+    "id": 16,
+    "description": "Track pet's health",
+    "size": 47,
+    "reviews": 5400,
+    "ratingAvg": 4.2,
+    "downloads": 8.0,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 530 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 1720 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=17",
+    "title": "Weatherly",
+    "companyName": "SkyTech",
+    "id": 17,
+    "description": "Accurate forecasts",
+    "size": 39,
+    "reviews": 15300,
+    "ratingAvg": 4.7,
+    "downloads": 6.0,
+    "ratings": [
+      { "name": "1 star", "count": 560 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 8940 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=18",
+    "title": "CalmMind",
+    "companyName": "ZenSpace",
+    "id": 18,
+    "description": "Meditation app",
+    "size": 64,
+    "reviews": 11800,
+    "ratingAvg": 4.8,
+    "downloads": 5.2,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 620 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 7640 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=19",
+    "title": "CookMate",
+    "companyName": "TasteTech",
+    "id": 19,
+    "description": "Home recipes.",
+    "size": 77,
+    "reviews": 9400,
+    "ratingAvg": 4.5,
+    "downloads": 2.6,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1320 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 4460 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?random=20",
+    "title": "SafeVault",
+    "companyName": "SecureNet",
+    "id": 20,
+    "description": "Protect passwords",
+    "size": 52,
+    "reviews": 10200,
+    "ratingAvg": 4.6,
+    "downloads": 3.1,
+    "ratings": [
+      { "name": "1 star", "count": 370 },
+      { "name": "2 star", "count": 510 },
+      { "name": "3 star", "count": 960 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 5660 }
+    ]
+  }
+]
